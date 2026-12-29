@@ -1,0 +1,181 @@
+body {
+  margin: 0;
+  background: #f4f6f8;
+}
+
+.hook-page {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 32px 20px 48px;
+  color: #1c2733;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  line-height: 1.6;
+}
+
+.hook-page *,
+.hook-page {
+  box-sizing: border-box;
+}
+
+.hook-header h1 {
+  margin: 0;
+  font-size: 34px;
+  line-height: 1.2;
+}
+
+.hook-header p {
+  margin: 4px 0 24px;
+  color: #53616f;
+}
+
+/* Tabs */
+.hook-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  border-bottom: 1px solid #cfd7df;
+}
+
+.hook-tab {
+  padding: 10px 14px;
+  border: 0;
+  border-bottom: 3px solid transparent;
+  background: none;
+  color: #53616f;
+  font: inherit;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.hook-tab:hover {
+  color: #1c2733;
+}
+
+.hook-tab-active {
+  border-bottom-color: #0b6e69;
+  color: #0b6e69;
+  font-weight: 600;
+}
+
+.hook-page button:focus-visible,
+.hook-demo input:focus {
+  outline: 3px solid #7cc4bf;
+  outline-offset: 1px;
+}
+
+/* Explanation left, demo right */
+.hook-content {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  gap: 40px;
+  margin-top: 28px;
+}
+
+.hook-content h2 {
+  margin: 0 0 8px;
+  font-size: 24px;
+}
+
+.hook-content h3 {
+  margin: 24px 0 8px;
+  font-size: 16px;
+}
+
+.hook-try h3:first-child {
+  margin-top: 4px;
+}
+
+.hook-explain p {
+  margin: 0;
+}
+
+.hook-explain pre {
+  margin: 0;
+  padding: 16px;
+  overflow-x: auto;
+  border-radius: 8px;
+  background: #1c2733;
+  color: #e6edf3;
+  font: 14px/1.6 Consolas, monospace;
+}
+
+.hook-try ol {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.hook-try li {
+  margin-bottom: 6px;
+}
+
+/* Demo box */
+.hook-demo {
+  padding: 20px;
+  border: 1px solid #cfd7df;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.hook-demo p {
+  margin: 0 0 12px;
+  font-size: 20px;
+  font-variant-numeric: tabular-nums;
+}
+
+.hook-demo button {
+  margin: 0 8px 8px 0;
+  padding: 9px 16px;
+  border: 0;
+  border-radius: 6px;
+  background: #0b6e69;
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+
+.hook-demo button:hover {
+  background: #095a56;
+}
+
+.hook-demo input {
+  width: 100%;
+  margin-bottom: 12px;
+  padding: 9px 12px;
+  border: 1px solid #8c9aa8;
+  border-radius: 6px;
+  font: inherit;
+}
+
+.hook-demo video {
+  width: 100%;
+  border-radius: 6px;
+}
+
+@media (max-width: 760px) {
+  .hook-content {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
+  }
+}
+
+/* Demo ke andar child component ka box */
+.hook-child {
+  margin: 8px 0 12px;
+  padding: 12px 14px;
+  border: 1px dashed #8c9aa8;
+  border-radius: 6px;
+}
+
+.hook-demo .hook-child p {
+  margin: 0;
+  font-size: 16px;
+}
+
+.hook-demo .hook-child button {
+  margin: 8px 0 0;
+}
+
+.hook-demo ul {
+  margin: 0 0 12px;
+  padding-left: 20px;
+}
